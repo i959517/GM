@@ -1,0 +1,5 @@
+{
+  "name": "多人文字冒險 RPG",
+  "description": "一個基於網頁的多人連線文字角色扮演遊戲，支援即時聊天與戰鬥。",
+  "requestFramePermissions": []
+}
